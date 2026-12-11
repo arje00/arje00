@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Piirros: miekka maahan työnnettynä ja liekki">
+<rect width="400" height="260" fill="#111418"/>
+<ellipse cx="200" cy="215" rx="150" ry="22" fill="#001e96" opacity=".7"/>
+<path d="M200 205 V70 M178 100 H222" stroke="#cfd6e6" stroke-width="8" stroke-linecap="round"/>
+<path d="M200 60 C170 20 230 10 200 -10" stroke="none" fill="none"/>
+<path d="M200 190 c-26-18-22-46-4-62 c0 14 10 20 14 22 c-2-12 6-24 14-30 c4 28 24 34 14 62 c-6 14-22 18-38 8z" fill="#f05a23"/>
+<path d="M200 190 c-12-8-10-22-2-30 c2 8 8 10 10 8 c4 8 8 14 2 22z" fill="#faaf3c"/>
+</svg>

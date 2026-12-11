@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Piirros: rikkoutunut kultainen rengas tummalla taivaalla">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#001e96"/><stop offset="1" stop-color="#111418"/></linearGradient></defs>
+<rect width="640" height="400" fill="url(#g)"/>
+<g fill="#00dbff" opacity=".7"><circle cx="80" cy="60" r="2"/><circle cx="200" cy="110" r="1.5"/><circle cx="520" cy="70" r="2"/><circle cx="440" cy="150" r="1.5"/><circle cx="590" cy="190" r="2"/><circle cx="120" cy="220" r="1.5"/></g>
+<circle cx="320" cy="180" r="110" fill="none" stroke="#faaf3c" stroke-width="16" stroke-dasharray="560 130" stroke-linecap="round"/>
+<circle cx="320" cy="180" r="84" fill="none" stroke="#f05a23" stroke-width="4" stroke-dasharray="380 150" opacity=".8"/>
+<path d="M0 330 L90 290 L170 320 L260 270 L340 315 L430 280 L520 318 L640 285 L640 400 L0 400Z" fill="#000"/>
+<path d="M318 330 V230 M300 250 H336" stroke="#e8e8f0" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Piirros: punertava kuu ja kaupungin siluetti">
+<rect width="400" height="260" fill="#2a0a1c"/>
+<circle cx="280" cy="90" r="55" fill="#e10069" opacity=".9"/>
+<circle cx="300" cy="80" r="48" fill="#2a0a1c"/>
+<path d="M0 260 V180 H30 V150 L45 125 L60 150 V190 H100 V140 H130 V200 H170 V160 L190 120 L210 160 V210 H260 V170 H300 V220 H350 V185 H400 V260Z" fill="#000"/>
+</svg>
